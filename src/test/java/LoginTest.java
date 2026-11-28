@@ -5,6 +5,11 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedCondition;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import java.time.Duration;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -23,8 +28,10 @@ public class LoginTest {
         driver.findElement(By.cssSelector("[data-qa='login-password']")).sendKeys("12345");
         driver.findElement(By.cssSelector("[data-qa='login-button']")).click();
 
-        WebElement error = driver.findElement(
-                By.xpath("//p[text()='Your email or password is incorrect!']"));
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        WebElement error = wait.until(
+                ExpectedConditions.visibilityOfElementLocated(
+                        By.xpath("//p[text()='Your email or password is incorrect!']")));
         assertTrue(error.isDisplayed());
     }
 
