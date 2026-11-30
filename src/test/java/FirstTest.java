@@ -17,7 +17,6 @@ public class FirstTest {
 
     @Test
     void homePageTitleTest() {
-
         String title = driver.getTitle();
         assertEquals("Automation Exercise", title);
     }
