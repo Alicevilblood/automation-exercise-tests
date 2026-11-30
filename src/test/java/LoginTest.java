@@ -21,4 +21,13 @@ public class LoginTest extends BaseTest {
         LoginPage loginPage = new LoginPage(driver);
         assertTrue(loginPage.isHeaderVisible());
     }
+
+    @Test
+    void loginWithCorrectCredentialsTest() {
+        LoginPage loginPage = new LoginPage(driver);
+        loginPage.login("Alice.test.fox@gmail.com", "12345Test");
+
+        HomePage homePage = new HomePage(driver);
+        assertTrue(homePage.isLoggedInVisible());
+    }
 }
