@@ -1,0 +1,32 @@
+# Automation Exercise Tests
+
+Учебный проект UI-автотестов для сайта [automationexercise.com](https://automationexercise.com) —
+демо-магазина, созданного для практики автоматизации тестирования.
+
+## Стек
+- Java 21
+- Maven
+- JUnit 5
+- Selenium WebDriver 4
+
+## Структура проекта
+- `src/main/java` — Page Object классы страниц (`LoginPage`)
+- `src/test/java` — тесты и базовый класс `BaseTest` (открытие и закрытие браузера)
+
+## Реализованные проверки
+| Тест | Что проверяет |
+|---|---|
+| `homePageTitleTest` | заголовок главной страницы |
+| `loginHeaderIsVisibleTest` | на странице логина виден заголовок «Login to your account» |
+| `loginWithIncorrectCredentialsTest` | при неверных email и пароле показывается ошибка |
+
+## Как запустить
+1. Установить JDK 21 и браузер Chrome.
+2. Открыть проект в IntelliJ IDEA.
+3. Правый клик на `src/test/java` → **Run 'All Tests'**.
+
+## В планах
+- [ ] Регистрация пользователя и позитивный тест логина
+- [ ] Тесты корзины
+- [ ] Отчёты Allure
+- [ ] API-тесты (REST Assured)
