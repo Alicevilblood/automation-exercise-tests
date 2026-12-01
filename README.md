@@ -10,7 +10,7 @@
 - Selenium WebDriver 4
 
 ## Структура проекта
-- `src/main/java` — Page Object классы страниц (`LoginPage`, 'HomePage')
+- `src/main/java` — Page Object классы страниц (`LoginPage`, 'HomePage', 'ProductsPage', 'CartPage')
 - `src/test/java` — тесты и базовый класс `BaseTest` (открытие и закрытие браузера)
 
 ## Реализованные проверки
@@ -20,6 +20,7 @@
 | `loginHeaderIsVisibleTest` | на странице логина виден заголовок «Login to your account» |
 | `loginWithIncorrectCredentialsTest` | при неверных email и пароле показывается ошибка |
 | `loginWithCorrectCredentialsTest` | вход с верными данными, видна надпись «Logged in as» |
+| `addProductToCartTest` | добавление товара в корзину и проверка, что он там виден |
 
 ## Как запустить
 1. Установить JDK 21 и браузер Chrome.
