@@ -7,14 +7,14 @@ import java.time.Duration;
 
 public class ProductsPage {
     private final WebDriver driver;
-    private final By addToCartButton = By.cssSelector("[data-product-id='3']");
     private final By viewCartLink = By.xpath("//u[text()='View Cart']");
 
     public ProductsPage(WebDriver driver) {
         this.driver = driver;
     }
 
-    public void addToCart() {
+    public void addToCart(int productId) {
+        By addToCartButton = By.cssSelector("[data-product-id='" + productId + "']");
         driver.findElement(addToCartButton).click();
     }
 

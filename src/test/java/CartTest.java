@@ -11,8 +11,8 @@ public class CartTest extends BaseTest {
 
     @Test
     void addProductToCartTest() {
-        ProductsPage productsPage = new ProductsPage(driverд);
-        productsPage.addToCart();
+        ProductsPage productsPage = new ProductsPage(driver);
+        productsPage.addToCart(3);
         productsPage.openCart();
 
         CartPage cartPage = new CartPage(driver);
