@@ -21,6 +21,7 @@
 | `loginWithIncorrectCredentialsTest` | при неверных email и пароле показывается ошибка |
 | `loginWithCorrectCredentialsTest` | вход с верными данными, видна надпись «Logged in as» |
 | `addProductToCartTest` | добавление товара в корзину и проверка, что он там виден |
+| `addTwoProductsToCartTest` | добавление двух товаров в корзину |
 
 ## Как запустить
 1. Установить JDK 21 и браузер Chrome.
@@ -29,6 +30,6 @@
 
 ## В планах
 - [x] Регистрация пользователя и позитивный тест логина
-- [ ] Тесты корзины
+- [x] Тесты корзины
 - [ ] Отчёты Allure
 - [ ] API-тесты (REST Assured)

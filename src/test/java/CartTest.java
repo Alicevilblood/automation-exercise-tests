@@ -18,4 +18,17 @@ public class CartTest extends BaseTest {
         CartPage cartPage = new CartPage(driver);
         assertTrue(cartPage.isProductVisible("Sleeveless Dress"));
     }
+
+    @Test
+    void addTwoProductsToCartTest() {
+        ProductsPage productsPage = new ProductsPage(driver);
+        productsPage.addToCart(3);
+        productsPage.clickContinueShopping();
+        productsPage.addToCart(1);
+        productsPage.openCart();
+
+        CartPage cartPage = new CartPage(driver);
+        assertTrue(cartPage.isProductVisible("Sleeveless Dress"));
+        assertTrue(cartPage.isProductVisible("Blue Top"));
+    }
 }

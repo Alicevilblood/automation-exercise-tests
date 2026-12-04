@@ -1,5 +1,4 @@
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
@@ -8,7 +7,7 @@ import java.time.Duration;
 public class ProductsPage {
     private final WebDriver driver;
     private final By viewCartLink = By.xpath("//u[text()='View Cart']");
-    private final By continueShoppingButton = By.xpath("//button[text()='Continue Shopping'");
+    private final By continueShoppingButton = By.xpath("//button[text()='Continue Shopping']");
 
     public ProductsPage(WebDriver driver) {
         this.driver = driver;
@@ -16,7 +15,8 @@ public class ProductsPage {
 
     public void addToCart(int productId) {
         By addToCartButton = By.cssSelector("[data-product-id='" + productId + "']");
-        driver.findElement(addToCartButton).click();
+        WebElement button = driver.findElement(addToCartButton);
+        ((JavascriptExecutor) driver).executeScript("arguments[0].click();", button);
     }
 
     public void openCart() {
