@@ -8,6 +8,7 @@
 - Maven
 - JUnit 5
 - Selenium WebDriver 4
+- Allure
 
 ## Структура проекта
 - `src/main/java` — Page Object классы страниц (`LoginPage`, 'HomePage', 'ProductsPage', 'CartPage')
@@ -27,9 +28,11 @@
 1. Установить JDK 21 и браузер Chrome.
 2. Открыть проект в IntelliJ IDEA.
 3. Правый клик на `src/test/java` → **Run 'All Tests'**.
+4. mvn test
+5. mvn allure:serve
 
 ## В планах
 - [x] Регистрация пользователя и позитивный тест логина
 - [x] Тесты корзины
-- [ ] Отчёты Allure
+- [x] Отчёты Allure
 - [ ] API-тесты (REST Assured)
