@@ -28,3 +28,6 @@ replay_pid*
 
 .allure/
 allure-results/
+
+# Maven build output
+target/

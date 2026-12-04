@@ -11,7 +11,7 @@
 - Allure
 
 ## Структура проекта
-- `src/main/java` — Page Object классы страниц (`LoginPage`, 'HomePage', 'ProductsPage', 'CartPage')
+- `src/main/java` — Page Object классы страниц (`LoginPage`, `HomePage`, `ProductsPage`, `CartPage`)
 - `src/test/java` — тесты и базовый класс `BaseTest` (открытие и закрытие браузера)
 
 ## Реализованные проверки
@@ -27,9 +27,10 @@
 ## Как запустить
 1. Установить JDK 21 и браузер Chrome.
 2. Открыть проект в IntelliJ IDEA.
-3. Правый клик на `src/test/java` → **Run 'All Tests'**.
-4. mvn test
-5. mvn allure:serve
+3. Запустить тесты одним из способов:
+   - правый клик на `src/test/java` → **Run 'All Tests'**;
+   - или в терминале: `mvn test`.
+4. Открыть Allure-отчёт: `mvn allure:serve`.
 
 ## В планах
 - [x] Регистрация пользователя и позитивный тест логина
